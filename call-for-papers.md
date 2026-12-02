@@ -29,9 +29,9 @@ Detailed formatting instructions are aligned with the EDCC 2027 [author instruct
 
 We solicit the following types of contributions:
 
-- **Full papers** presenting original research results.
-- **Short papers** presenting work in progress, position papers, or tool/prototype descriptions.
-- **Industrial experience reports** describing practical challenges and lessons learned in the SDV domain.
+- **Full papers** (10 pages) presenting original research results.
+- **Short papers** (8 pages) presenting work in progress, position papers, or tool/prototype descriptions.
+- **Industrial experience reports** (8 pages) describing practical challenges and lessons learned in the SDV domain.
 
 Submissions must be original, unpublished work that is not under review elsewhere, and must be written in English.
 
