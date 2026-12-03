@@ -33,6 +33,7 @@ We solicit the following types of contributions:
 - **Short papers** (8 pages) presenting work in progress, position papers, or tool/prototype descriptions.
 - **Industrial experience reports** (8 pages) describing practical challenges and lessons learned in the SDV domain.
 
+Page limits exclude references.
 Submissions must be original, unpublished work that is not under review elsewhere, and must be written in English.
 
 Papers must be submitted electronically via the [SHAMAN 2027 EasyChair submission page](https://easychair.org/conferences/?conf=shaman2027).
