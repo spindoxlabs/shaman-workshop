@@ -25,7 +25,7 @@ permalink: /organization/
 {% endfor %}
 </div>
 
-## Technical Program Committee
+## Technical Program Committee (In progress)
 
 {% if site.data.committee.tpc.size > 0 %}
 <ul class="tpc-list">
