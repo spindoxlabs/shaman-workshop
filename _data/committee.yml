@@ -56,6 +56,30 @@ chairs:
       Pedro Ferreira do Souto is an Assistant Professor of the Department of Informatics Engineering of the Faculty of Engineering of the University of Porto. He holds a Ph.D. in Computer Science of the State University of New York at Stony Brook. His main research interests are on real-time systems scheduling and on distributed systems with a focus on fault-tolerance and anomaly detection. He has served on the Technical Program Committee of several IEEE ETFA conferences and acted as reviewer of international conferences and journals, such as the Journal of Systems Architecture.
 
 # Technical Program Committee — to be completed.
-tpc: []
-#  - name: Jane Doe
-#    affiliation: University of Somewhere, Country
+tpc:
+  - name: João Almeida
+    affiliation: University of Aveiro, Portugal
+
+  - name: Konstantinos Bletsas
+    affiliation: University of Porto, Portugal
+
+  - name: Paolo Burgio
+    affiliation: University of Modena and Reggio Emilia, Italy
+
+  - name: András Földvári
+    affiliation: Budapest University of Technology and Economics, Hungary
+
+  - name: Michael Karner
+    affiliation: Virtual Vehicle Research GmbH, Austria
+
+  - name: Pietro Liguori
+    affiliation: University of Naples Federico II, Italy
+
+  - name: Panagiotis Rizomiliotis
+    affiliation: Harokopio University of Athens, Greece
+
+  - name: Vladimir Stankovic
+    affiliation: City St George's, University of London, United Kingdom
+
+  - name: Patrick Meumeu Yomsi
+    affiliation: CISTER Research Lab, Universidade Técnica do Porto, Portugal
